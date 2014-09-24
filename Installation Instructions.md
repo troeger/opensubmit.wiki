@@ -1,5 +1,3 @@
-## Installation of the web application
-
 * Download the latest source code release of the web application.
 * Unpack it somewhere in a folder that your web server can access.
 * Run `pip install -r requirements.txt`.
