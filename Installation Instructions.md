@@ -1,3 +1,5 @@
+## Web Server
+
 * Download the latest source code release of the web application.
 * Unpack it somewhere in a folder that your web server can access.
 * Run `pip install -r requirements.txt`.
@@ -12,3 +14,13 @@ Here is a typical WSGI configuration for Apache:
       WSGIDaemonProcess opensubmit
       WSGIProcessGroup  opensubmit
       Alias /opensubmit/static    <src_dir>/opensubmit/static
+
+## Code Evaluators
+
+* Download the latest source code release of the executor application.
+* Choose a dedicated machine beside the web server. This will compile (and run) the student submissions.
+* Install the script from '/jobexec' there.
+* Think again. IT WILL RUN THE STUDENT SUBMISSIONS. Perform all neccessary security precautions, such as network isolation and limited local rights.
+* Adjust executor.cfg according to your needs.
+* Add executor.py to cron, so that it regulary asks the web server for fresh work. We have good experiences with a 30s interval.
+

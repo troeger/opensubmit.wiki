@@ -7,10 +7,15 @@ The application relies on a combination of users roles and course-specific setti
   * Make sure that _Staff status_ is activated. Otherwise, he/she has no chance to enter the teacher backend at all.
   * Assign the user either to the _Course Owners_ or the _Student Tutors_ group. Course owners can do nasty things, such as re-defining grading schemes and modifying assignments. You typically never want a student to have these rights, even though he might act as corrector for you. _Student tutors_ only have the generic right to edit submissions, especially for grading.
 
+[[images/backend_userdetails.png]]
+
 ### Give rights for particular courses
 
 Users being enabled to work in the backend cannot automatically have access to courses or submissions. They also must be explicitely assigned to a course:
 
 * Create or edit the course details in the _Courses_ section of the teacher backend.
-* Choose the course owner in the _Owner' section.
+* Choose the course owner in the _Owner_ section.
 * Choose some student tutors for this course in the _Tutors_ section.
+
+[[images/backend_coursedetails.png]]
+
