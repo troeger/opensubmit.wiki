@@ -10,12 +10,16 @@ The **student frontend** allows to ...
 * ... see the grading / code validation status for these solutions.
 * ... see the characteristics of code evaluation machines.
 
+The root page of the web application is the login screen for the student frontend. 
+
 The **teacher backend** allows to ...
 
 * ... manage user accounts and assign roles (course owner, student tutors).
 * ... manage courses and their assignments.
 * ... grade submissions.
 * ... manage student notifications about gradings.
+
+The teacher backend pages can be reached with the link in the lower left corner of the student frontend.
 
 The following documentation pages explain different aspects of the system:
 
