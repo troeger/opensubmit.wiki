@@ -39,7 +39,21 @@ If you don't like the idea, simply set soft and hard deadline to the same timest
 
 ### Attachments
 
-TBD
+Each assignment can be configured to expect a file atachment as part of the student solution submission. For the ease of internal management, only one file per submission is allowed.
+
+The _has attachment_ flag in the assignment settings defines if the student is demanded to add a file to the solution. Setting only this flag would allow you to let the students to upload some PDF or text file as part of their solution.
+
+In case you want to leverage the code evaluation features of OpenSubmit, more settings must be done. The student code upload is then expected to be a ZIP or TGZ file, which you need to state in your own assignment description document.
+
+The _attachment test timeout_ value defines how long student code is allowed to run on the test machines. This should be some expected maximum value for correct solutions, and serves as last line of defense against broken or never-ending student code. Code extending this timeout value is marked as 'validity test failed' (see [[submission state model|Submission States]]).
+
+The _attachment test compile_ flag declares if the student code should be compiled before running the validation scripts. If this is set, the both the commands `./configure` (allowed to fail) and `make` (not allowed to fail) are called in the direcory where the student code was unpacked on the test machine.
+
+The _attachment test validity_ file is the validation script to be executed *automatically* for each student submission. Details about this validator are described on a [[separate page|Validators]]. Code failing this test is marked as 'validity test failed' (see [[submission state model|Submission States]]).
+
+The _validty script download_ flag defines if the students should get a link to the validation script for downloading it. This makes programming for the students much more easy, since the can locally if their uploaded code would pass the validation checks.
+
+The _attachment test full_ file is the full test script. The programming rules for this script are the same as for [[validators|Validators]]. This test code is never executed automatically, but only on direct request in the teacher backend. The idea here is to have some additional measurements or checks being done **after** the deadline, in order to allow better grading or ranking of students. Code failing this test is marked as 'full test failed' (see [[submission state model|Submission States]]).
 
 [[images/backend_assignmentdetails.png]]
 
