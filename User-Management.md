@@ -1,4 +1,4 @@
-The application relies on a combination of users roles and course-specific settings. Please consider carefully who you give which permissions, especially when students are involved.
+The application relies on a combination of users roles and course-specific settings. Please consider carefully who you give which permissions, especially when students are involved. Before starting to create accounts, please understand the distinguishing between **student frontend** and **teacher backend**, as explained in the [[user manual|User Manual]].
 
 ### Enable users to work in the backend
 
