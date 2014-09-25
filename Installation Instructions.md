@@ -15,7 +15,7 @@ Here is a typical WSGI configuration for Apache:
       WSGIProcessGroup  opensubmit
       Alias /opensubmit/static    <src_dir>/opensubmit/static
 
-## Code Evaluators
+## Test machines for student code
 
 * Download the latest source code release of the executor application.
 * Choose a dedicated machine beside the web server. This will compile (and run) the student submissions.
