@@ -4,7 +4,7 @@ Course management involves the management of assignments, submissions and their 
 
 In the teacher backend, new courses can be created by users having the _Superuser status_ flag activated in their user settings. By default, this is only the case for the superuser you created during the [[installation|Installation Instructions]].
 
-In the _Courses_ section of the backend landing page, you can create a new course. The most important settings are the course owner and the student tutors (see also the [[description of user roles|User Manual]]). 
+In the _Courses_ section of the backend landing page, you can create a new course. The most important settings are the course owner and the student tutors (see also the [[description of user roles|User Management]]). 
 
 If you want to allow group work in your course assignments, set the _Max authors_ setting to a value greater than 1.
 
