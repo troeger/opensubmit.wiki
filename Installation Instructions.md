@@ -22,4 +22,5 @@ Here is a typical WSGI configuration for Apache:
 * Install the script from _/jobexec_ there.
 * Think again. IT WILL RUN THE STUDENT SUBMISSIONS. Perform all neccessary security precautions, such as network isolation and limited local rights.
 * Adjust [executor.cfg](https://github.com/troeger/opensubmit/blob/master/jobexec/executor.cfg.template) according to your needs.
-* Add _executor.py_ to cron, so that it regulary asks the web server for fresh work. We have good experiences with a 30s interval.
+* Add _executor.py run_ to cron, so that it regulary asks the web server for fresh work. We have good experiences with a 30s interval.
+* Run _executor.py register_ once, in order to register your test machine in the OpenSubmit web server.
