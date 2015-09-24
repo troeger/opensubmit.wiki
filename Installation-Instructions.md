@@ -1,0 +1,16 @@
+## Web Server
+
+* Download the latest release, e.g. "OpenSubmit-0.4.0.tar.gz".
+* Run `pip install <downloaded file>` as root, or in a VirtualEnv environment.
+* Run `opensubmit install_web` and follow the instructions. Make sure that you adjust _/etc/opensubmit/settings.ini_ correctly. You can run the script multiple times to check your configuration.
+* Configure your web server. An example configuration for Apache 2.4 / mod_wsgi is stored at _/etc/opensubmit/apache24.config_.  
+* Perform a login into the teacher backend. Create some teacher accounts according to the [[user management instructions|User Management]]. Student logins are created automatically on first login.
+
+## Test machines for student code
+
+* Choose a dedicated machine beside the web server. This will compile (and run) the student submissions.
+* Think again. IT WILL RUN THE STUDENT SUBMISSIONS. Perform all neccessary security precautions, such as network isolation and limited local rights.
+* Download the latest release, e.g. "OpenSubmit-0.4.0.tar.gz".
+* Run `pip install <downloaded file>` as root, or in a VirtualEnv environment.
+* Run `opensubmit install_executor` and follow the instructions. Make sure that you adjust _/etc/opensubmit/executor.ini_ correctly. You can run the script multiple times to check your configuration.
+* Add a call to `opensubmit executor` to cron, so that it regulary asks the web server for fresh work. We have good experiences with a 30s interval. YOu can also do it manually for testing purposes.
