@@ -2,8 +2,8 @@
 
 * Download the latest release, e.g. "OpenSubmit-0.4.0.tar.gz".
 * Run `pip install <downloaded file>` as root, or in a VirtualEnv environment.
-* Run `opensubmit install_web` and follow the instructions. Make sure that you adjust _/etc/opensubmit/settings.ini_ correctly. You can run the script multiple times to check your configuration.
-* Configure your web server. An example configuration for Apache 2.4 / mod_wsgi is stored at _/etc/opensubmit/apache24.config_.  
+* Run `opensubmit install_web` and follow the instructions. Make sure that you adjust _/etc/opensubmit/settings.ini_ according to your environment. You can run the script multiple times to check your settings.
+* Configure your web server. An example configuration for Apache 2.4 / mod_wsgi with all the right paths is generated into _/etc/opensubmit/apache24.config_.  
 * Perform a login into the teacher backend. Create some teacher accounts according to the [[user management instructions|User Management]]. Student logins are created automatically on first login.
 
 ## Test machines for student code
