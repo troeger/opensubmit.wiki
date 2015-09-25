@@ -1,6 +1,6 @@
 ## Web Server
 
-* Download the latest release, e.g. "OpenSubmit-0.4.0.tar.gz".
+* Download the [latest release](https://github.com/troeger/opensubmit/releases/latest).
 * Run `pip install <downloaded file>` as root, or in a VirtualEnv environment.
 * Run `opensubmit install_web` and follow the instructions. Make sure that you adjust _/etc/opensubmit/settings.ini_ according to your environment. You can run the script multiple times to check your settings.
 * Configure your web server. An example configuration for Apache 2.4 / mod_wsgi with all the right paths is generated into _/etc/opensubmit/apache24.config_.  
