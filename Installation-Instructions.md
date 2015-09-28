@@ -3,7 +3,7 @@
 * Download the [latest release](https://github.com/troeger/opensubmit/releases/latest).
 * Run `pip install <downloaded file>` as root, or in a VirtualEnv environment. If you get error messages about unresolved dependencies, try running `pip install -U <downloaded file>`.
 * Run `opensubmit install_web` and follow the instructions. Make sure that you adjust _/etc/opensubmit/settings.ini_ according to your environment. You can run the script multiple times to check your settings.
-* Configure your web server. An example configuration for Apache 2.4 / mod_wsgi with all the right paths is generated into _/etc/opensubmit/apache24.config_.  
+* Configure your web server. An example configuration snippet for Apache 2.4 with mod_wsgi is generated into _/etc/opensubmit/apache24.config_, based on your configuration. You can [include](http://httpd.apache.org/docs/2.4/en/mod/core.html#include) this file in some [virtual host configuration](http://httpd.apache.org/docs/2.4/vhosts/examples.html). 
 * Perform a login into the teacher backend. Create some teacher accounts according to the [[user management instructions|User Management]]. Student logins are created automatically on first login.
 
 ## Test machines for student code
