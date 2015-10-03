@@ -8,13 +8,13 @@
 
 * opensubmit-web configure
 * nano /etc/opensubmit/settings.ini 
---* HOST: http://localhost # use HTTP
---* MEDIA_ROOT: /var/lib/opensubmit/submissions
---* DATABASE_NAME: /var/lib/opensubmit/submit.db
+ * HOST: http://localhost # use HTTP
+ * MEDIA_ROOT: /var/lib/opensubmit/submissions
+ * DATABASE_NAME: /var/lib/opensubmit/submit.db
 * opensubmit-web configure
 
 * nano /etc/apache2/sites-enabled/000-default.conf 
---* Insert "Include /etc/opensubmit/apache24.conf" after "#Include conf-available/serve-cgi-bin.conf"
+ * Insert "Include /etc/opensubmit/apache24.conf" after "#Include conf-available/serve-cgi-bin.conf"
 * service apache2 restart
 
 * opensubmit-web createsuperuser
