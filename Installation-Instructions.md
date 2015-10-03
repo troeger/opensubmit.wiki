@@ -7,6 +7,7 @@
 * Run `opensubmit-web createsuperuser` to get an admin account.
 * Let some people authenticate themselves, so that new users are created.
 * Perform a login into the backend. Create some teacher accounts according to the [[user management instructions|User Management]], by giving existing users the according roles.
+* You can also check out our [example installation log](Installation-Log.md)
 
 ## Test machines for student code
 
