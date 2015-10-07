@@ -19,5 +19,17 @@
 
 * opensubmit-web createsuperuser
 
-* Open "http://localhost/submit" in browser
-* Open "http://localhost/submit/admin" in browser and log in
+### Validate install:
+* open "http://localhost/submit" in browser
+ * register new user with OpenID-Provider
+ * fill all fields
+* open "http://localhost/submit/admin" in another browser (or same browser in incognito mode)
+ * log in as admin (default is root)
+* edit the new user to be a teacher (click _Users_, then the one you logged in as in the first browser)
+ * check _Staff _status
+ * no **not **check _Superuser_ status
+ * add to _Student Tutors_ and _Course Owners_ group
+ * add permission "opensubmit | course | can add course" (otherwise only the admin can create new courses)
+* open "http://localhost/submit/teacher/" in first browser
+ * add new courses and assignments as you like :)
+
