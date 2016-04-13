@@ -10,6 +10,8 @@ If you want to allow group work in your course assignments, set the _Max authors
 
 The _Active_ checkbox decides if any assignments from this course are shown to the students, regardless of their deadlines. This allows to put courses in an 'archive' mode after the term is over.
 
+The LTI key and LTI passphrase are optional. You need to configure them if you want other learning management systems (LMSs), such as Moodle, to integrate OpenSubmit into their content. In this case, the LMS needs a key and a passphrase that you configure separately for each OpenSubmit course. This makes sure that the system knows automatically the course in which the external LMS user is interested in. Such users don't need to perform any authentication, OpenSubmit believes in the identify information forwarded by the LMS. If the user already exists with the same email address, the LMS identity is added to his social login credentials.
+
 [[images/backend_coursedetails.png]]
 
 ## Grading scheme creation
@@ -58,4 +60,3 @@ The _attachment test full_ file is the full test script. The programming rules f
 [[images/backend_assignmentdetails.png]]
 
 When all assignments and course settings are in place, the [[grading procedure|Grading Procedure]] can take place after the hard deadline.
-
