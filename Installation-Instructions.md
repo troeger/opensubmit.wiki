@@ -23,3 +23,5 @@
   * Run `pip install <downloaded file>` as root or in a VirtualEnv environment. If you get error messages about unresolved dependencies, try running `pip install -U <downloaded file>`.
 * Run `opensubmit-exec configure` and follow the instructions. Make sure that you adjust _/etc/opensubmit/executor.ini_ correctly. You can run the script multiple times to check your configuration.
 * Add a call to `opensubmit-exec run` to cron, so that it regulary asks the web server for fresh work. We have good experiences with a 30s interval. You can also do it manually for testing purposes.
+
+Smart students may try to connect to their own machines from their code, mainly to copy tutor validation scripts. An easy prevention mechanism for that is the restriction of your test machine routing to the OpenSubmit web server only. 
