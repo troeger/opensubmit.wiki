@@ -12,6 +12,12 @@ The _Active_ checkbox decides if any assignments from this course are shown to t
 
 The LTI key and LTI passphrase are optional. You need to configure them if you want other learning management systems (LMSs), such as Moodle, to integrate OpenSubmit into their content. In this case, the LMS needs a key and a passphrase that you configure separately for each OpenSubmit course. This makes sure that the system knows automatically the course in which the external LMS user is interested in. Such users don't need to perform any authentication, OpenSubmit believes in the identify information forwarded by the LMS. If the user already exists with the same email address, the LMS identity is added to his social login credentials.
 
+## Linking to the course assignments
+
+Depending on the authentication provider, students get automatically an account and end up on the student dashboard. By default, none of the existing active courses in OpenSubmit is linked to them. This leads to the fact that they can't see any course assignments by default.
+
+If you want to make sure that students automatically see the assignments for your course, you need to tell OpenSubmit the  course ID when entering it. This can be done by linking to a course-specific OpenSubmit URL, for example on your group home page or in your LMS. The URL is shown in the course details page.
+
 ## Grading scheme creation
 
 Before you can create assignments for students, you must think about the grading scheme. A grading scheme is an arbitrary collection of gradings, were each grading either means 'pass' or 'fail'. For this reason, you first need to create some gradings (w.g. 'A', 'B', 'C', 'D', 'E', 'F') before you put them together as one named grading scheme.
