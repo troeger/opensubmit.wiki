@@ -63,18 +63,18 @@ The _Full test script_ file is very similar to the validation script, the progra
 
 The _Support files_ archive is a set of files that you want to have in the directory of the student submission, regardless of what is done. This works in addition to the semantics above. All in all, the following happens on the executor:
 
-  * A temporary directory is created. Let's call it 'tmp' for the moment.
-  * The student submission is downloaded into 'tmp'.
-  * If the student submission is an archive, it is unpacked in 'tmp'.
-  * The support files archive is downloaded, if given, and also unpacked in 'tmp'. 
-  * On compilation: Configure / Make are called and the results are reported.
+  * A temporary directory is created. Let's call it `tmp` for the moment.
+  * The student submission is downloaded into `tmp`.
+  * If the student submission is an archive, it is unpacked in `tmp`.
+  * The support files archive is downloaded, if given, and also unpacked in `tmp`. 
+  * On compilation: `./configure` and `make` are called and the results are reported.
   * On validation: 
-    * Configure / Make are called.
-    * The validator script is downloaded. If it is an archive, it is unpacked into 'tmp'. 
+    *  `./configure` and `make` are called.
+    * The validator script is downloaded. If it is an archive, it is unpacked into `tmp`. 
     * The validator is executed and the results are reported.
   * On full test: 
     * Configure / Make are called.
-    * The full test script is downloaded. If it is an archive, it is unpacked into 'tmp'. 
+    * The full test script is downloaded. If it is an archive, it is unpacked into `tmp`. 
     * The full test is executed and the results are reported.
 
 The _Test machines_ box allows you to choose which executors will take care of this assignment. Students can see the details of the chosen machines on their dashboard, e.g. the installed compiler version.
