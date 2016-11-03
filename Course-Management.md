@@ -43,23 +43,31 @@ In the time period between soft and hard deadline, the countdown for the assignm
 
 If you don't like the idea, simply set soft and hard deadline to the same timestamp.
 
-### Attachments
+### Student File Uploads
 
-Each assignment can be configured to expect a file atachment as part of the student solution submission. For the ease of internal management, only one file per submission is allowed.
+Each assignment can be configured to expect a file upload as part of the student solution submission. For the ease of internal management, only one file per submission is allowed. Students typically submit archives (ZIP / TGZ) or PDF files, but the system puts no restrictions on this.
 
-The _has attachment_ flag in the assignment settings defines if the student is demanded to add a file to the solution. Setting only this flag would allow you to let the students to upload some PDF or text file as part of their solution.
+You can find the enabling checkbox for student uploads below the grading scheme setting. If you enable this, several unique features of OpenSubmit become available:
 
-In case you want to leverage the code evaluation features of OpenSubmit, more settings must be done. The student code upload is then expected to be a ZIP or TGZ file, which you need to state in your own assignment description document.
+#### Compilation tests
 
-The _attachment test timeout_ value defines how long student code is allowed to run on the test machines. This should be some expected maximum value for correct solutions, and serves as last line of defense against broken or never-ending student code. Code extending this timeout value is marked as 'validity test failed' (see [[submission state model|Submission States]]).
+The _Compile test ?_ flag declares if the student code should be compiled after it was submitted. If this is set, both the commands `./configure` (allowed to fail) and `make` (not allowed to fail) are called in the directory where the student code was unpacked on the test machine.
 
-The _attachment test compile_ flag declares if the student code should be compiled before running the validation scripts. If this is set, the both the commands `./configure` (allowed to fail) and `make` (not allowed to fail) are called in the direcory where the student code was unpacked on the test machine.
+#### Validation tests
 
-The _attachment test validity_ file is the validation script to be executed *automatically* for each student submission. Details about this validator are described on a [[separate page|Validators]]. Code failing this test is marked as 'validity test failed' (see [[submission state model|Submission States]]).
+The _Validation Script_ file is the validation script to be executed *automatically* for each student submission. Details about how to write such a thing are described on a [[separate page|Validators]]. Submissions failing in this test are marked as 'validity test failed' (see [[submission state model|Submission States]]).
 
-The _validty script download_ flag defines if the students should get a link to the validation script for downloading it. This makes programming for the students much more easy, since the can locally if their uploaded code would pass the validation checks.
+The _Download of validation script?_ flag defines if the students should get a link on their Dashboard to the validation script. This makes programming for the students much more easy, since the can locally if their uploaded code would pass the validation checks.
 
-The _attachment test full_ file is the full test script. The programming rules for this script are the same as for [[validators|Validators]]. This test code is never executed automatically, but only on direct request in the teacher backend. The idea here is to have some additional measurements or checks being done **after** the deadline, in order to allow better grading or ranking of students. Code failing this test is marked as 'full test failed' (see [[submission state model|Submission States]]).
+The _Full test script_ file is very similar to the validation script, the programming rules are [[the same|Validators]]. The main difference is that these test results are not visible to the students. The tests are executed after the hard deadline, since they are assumed to be long-running and resource expensive. They are intended to support the teachers in their grading with additional information. 
+
+The _Test machines_ box allows you to choose which executors will take care of this assignment. Students can see the details of the chosen machines on their dashboard, e.g. the installed compiler version.
+
+The _Timeout for tests_ value defines how long student code is allowed to run on the test machines. This should be some expected maximum value for correct solutions, and serves as last line of defense against broken or never-ending student code. Code extending this timeout value is marked as 'validity test failed' (see [[submission state model|Submission States]]).
+
+
+
+
 
 [[images/backend_assignmentdetails.png]]
 
