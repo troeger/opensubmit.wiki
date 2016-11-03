@@ -47,7 +47,9 @@ If you don't like the idea, simply set soft and hard deadline to the same timest
 
 Each assignment can be configured to expect a file upload as part of the student solution submission. For the ease of internal management, only one file per submission is allowed. Students typically submit archives (ZIP / TGZ) or PDF files, but the system puts no restrictions on this.
 
-You can find the enabling checkbox for student uploads below the grading scheme setting. If you enable this, several unique features of OpenSubmit become available:
+You can find the enabling checkbox for student uploads below the grading scheme setting. If you enable this, a unique feature of OpenSubmit become available - the validation of student submissions.
+
+### Student File Validations
 
 #### Compilation tests
 
