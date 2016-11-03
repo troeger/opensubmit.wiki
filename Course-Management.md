@@ -65,10 +65,4 @@ The _Test machines_ box allows you to choose which executors will take care of t
 
 The _Timeout for tests_ value defines how long student code is allowed to run on the test machines. This should be some expected maximum value for correct solutions, and serves as last line of defense against broken or never-ending student code. Code extending this timeout value is marked as 'validity test failed' (see [[submission state model|Submission States]]).
 
-
-
-
-
-[[images/backend_assignmentdetails.png]]
-
 When all assignments and course settings are in place, the [[grading procedure|Grading Procedure]] can take place after the hard deadline.
