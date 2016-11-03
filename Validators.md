@@ -14,4 +14,6 @@ Independent from the fact that validators might be archives, you have also the s
   * Validator archive: validator.py, input data for validation
   * Full test archive: validator.py, bigger input data for extended tests
 
+You can now make sure that some tutor files are even available for compilation, while others are only available for validation.
+
 The OpenSubmit daemon on the execution host calls the validator script with a command-line argument. This is a file name that can be used by the validator script to store performance information. Data contained in that file is sent to the OpenSubmit web server as additional performance information, which can be analyzed in the backend.
