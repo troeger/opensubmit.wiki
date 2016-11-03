@@ -10,9 +10,9 @@ Validators can also be [[uploaded in the teacher backend|Course Management]] as 
 
 Independent from the fact that validators might be archives, you have also the support files archive that is unpacked before the validators. Here is an example:
 
-  * Suport files archive: Predefined Makefile from the tutor
-  * Validator archive: validator.py, input data for validation
-  * Full test archive: validator.py, bigger input data for extended tests
+  * Suport files archive: Predefined `Makefile` from the tutor
+  * Validator archive: `validator.py`, input data for validation
+  * Full test archive: `validator.py`, bigger input data for extended tests
 
 You can now make sure that some tutor files are even available for compilation, while others are only available for validation.
 
