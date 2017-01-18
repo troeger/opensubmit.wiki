@@ -1,3 +1,10 @@
+***
+
+Please note that this an **outdated** note from one of the developers. The **official installation procedure** is described [here](https://github.com/troeger/opensubmit/wiki/Installation-Instructions)
+
+***
+
+
 ## Detailed Web Server Installation Log (for Ubuntu x64 14.04.3)
 
 * sudo su
@@ -32,4 +39,3 @@
  * add permission "opensubmit | course | can add course" (otherwise only the admin can create new courses)
 * open "http://localhost/submit/teacher/" in first browser
  * add new courses and assignments as you like :)
-
