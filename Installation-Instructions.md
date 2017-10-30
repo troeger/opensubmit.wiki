@@ -1,3 +1,15 @@
+## General
+
+OpenSubmit runs with Python 3.6 or newer versions. There is no backward compatbility to older versions of Python.
+
+## Developers
+
+  * Install Python3.6 or newer
+  * Clone the opensubmit repository
+  * Install a virtualenv with `python3 -m venv venv`
+  * Enter the virtualenv with `source venv/bin/active`
+  * Run `make tests` to install all dependencies and run all tests
+  
 ## Web Server (opensubmit-web)
 
 * From PIP (recommended):
