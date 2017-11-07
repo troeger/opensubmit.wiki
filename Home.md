@@ -1,6 +1,1 @@
-Welcome to the OpenSubmit wiki!
-
-You may be interested in the following pages:
-
-* [[User Manual]]
-* [[Installation Instructions]]
+Please consult http://open-submit.org for further information.
